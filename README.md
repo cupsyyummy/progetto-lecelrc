@@ -129,6 +129,17 @@ Le trovi in `EnvConfig` (`racing_sim/env.py`): pista, numero e ampiezza dei
 raggi, durata del passo, giri, partenza casuale (`random_start=True`, utile
 per esplorare tutta la pista), parametri fisici dell'auto (`CarParams`).
 
+## Passo 2: Q-learning e SARSA a mano
+
+Teoria, guida alla lettura del codice ed esercizi in
+[docs/passo2_rl_tabellare.md](docs/passo2_rl_tabellare.md).
+
+```bash
+python -m rl_tabellare.cliff         # riscaldamento: la differenza tra i due algoritmi
+python -m rl_tabellare.confronto     # allena entrambi sull'ovale (~5 min), grafico + pilota automatico
+python -m rl_tabellare.guarda risultati/qlearning_ovale.npz
+```
+
 ## Com'è fatto
 
 | file                         | cosa contiene                                               |
@@ -141,6 +152,7 @@ per esplorare tutta la pista), parametri fisici dell'auto (`CarParams`).
 | `racing_sim/render.py`       | grafica con pygame                                          |
 | `racing_sim/play.py`         | guida da tastiera                                           |
 | `examples/`                  | pilota automatico di riferimento e benchmark di velocità    |
+| `rl_tabellare/`              | passo 2: Q-learning e SARSA scritti a mano con NumPy        |
 
 La fisica è semplice ma ha un punto importante: l'aderenza è limitata, quindi
 se entri in curva troppo veloce l'auto allarga e finisce fuori. Per fare il
