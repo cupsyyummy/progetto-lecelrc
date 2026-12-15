@@ -6,3 +6,4 @@ venv/
 *.egg-info/
 runs/
 *.mp4
+risultati/
